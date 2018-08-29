@@ -20,7 +20,7 @@ Go to a page and try the extension.
 **Read Selected Text Using Amazon Polly**
 * Select a text in the page and right-click the selection. 
 * Select 'Read Selected Text Using Amazon Polly'.
-* You can select the language and listen to the text. 
+* The text is shown the dialog, you can change and listen to the text. 
 
 ### Amazon Translate functions
 
@@ -28,15 +28,23 @@ Go to a page and try the extension.
 * Select a text in the page and right-click the selection. 
 * Select 'Translate Selected Text Using Amazon Translate'.
 * You can select the source and target languages and listen to the main text and the translated text using speaker icons.
-
+* You can change the source text and click 'Translate' again.
 
 ### Amazon Rekognition functions
-1. Click Authy token input and right-click the input. Select 'Set Authy Token From Camera Using Amazon Rekognition'.
-Give permission to use camera and the video starts to be shown in a div. Open Authy app on your phone and place your phone screen in the front of your camera after the token is shown. After the code is shown in the div, click the video div to take picture and read the code.
 
-2. Click any image in the page and right-click the image. Select 'Detect Text Using Amazon Rekognition'.
-Please note that this function is available on <img tags only. It won't work for divs with a background image.
-The image is shown in the dialog and the image is sent to Rekognition for detecting text. Please note that Amazon Rekognition can detect up to 50 for now. The detected text is shown in the textarea below.
+**Set Authy Token From Camera Using Amazon Rekognition**
+
+* Click to the input field that Authy token will be entered and right-click the input field.
+* Select 'Set Authy Token From Camera Using Amazon Rekognition'.
+* Give permission to use camera if requested and the video starts to be shown in a div. 
+* Open Authy app on your phone and place your phone screen in the front of your camera after the token is shown
+* After you see the code in the div, click the video div to take picture and read the code using Rekognition.
+
+**Detect Text Using Amazon Rekognition**
+* Click any image in the page and right-click the image (Please note that this function is available on <img> tags only. It won't work for divs with a background image.). 
+* Select 'Detect Text Using Amazon Rekognition'.
+* The image is shown in the dialog and sent to Rekognition for detecting text. Please note that Amazon Rekognition can detect up to 50 words for now. 
+* The detected text is shown in the textarea below.
 
 
  
