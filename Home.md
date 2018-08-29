@@ -36,15 +36,15 @@ Go to a page and try the extension.
 
 * Click to the input field that Authy token will be entered and right-click the input field.
 * Select 'Set Authy Token From Camera Using Amazon Rekognition'.
-* Give permission to use camera if requested and the video starts to be shown in a div. 
+* Give permission to use the camera if requested and the video starts to be shown in a div. 
 * Open Authy app on your phone and place your phone screen in the front of your camera after the token is shown
-* After you see the code in the div, click the video div to take picture and read the code using Rekognition.
+* After you see the code in the div, click the video div to take the picture and read the code using Rekognition.
 
 **Detect Text Using Amazon Rekognition**
-* Click any image in the page and right-click the image (Please note that this function is available **on img tags only**. It won't work for divs with a background image.). 
+* Click any image in the page and right-click the image (Please note that this function is **available on img tags only**. It won't work for divs with a background image.). 
 * Select 'Detect Text Using Amazon Rekognition'.
 * The image is shown in the dialog and sent to Rekognition for detecting text. Please note that Amazon Rekognition can detect up to 50 words for now. 
-* The detected text is shown in the textarea below.
+* The detected text is shown in the text area below.
 
 
  
