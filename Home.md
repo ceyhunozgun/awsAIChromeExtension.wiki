@@ -41,7 +41,7 @@ Go to a page and try the extension.
 * After you see the code in the div, click the video div to take picture and read the code using Rekognition.
 
 **Detect Text Using Amazon Rekognition**
-* Click any image in the page and right-click the image (Please note that this function is available on <img> tags only. It won't work for divs with a background image.). 
+* Click any image in the page and right-click the image (Please note that this function is available **on img tags only**. It won't work for divs with a background image.). 
 * Select 'Detect Text Using Amazon Rekognition'.
 * The image is shown in the dialog and sent to Rekognition for detecting text. Please note that Amazon Rekognition can detect up to 50 words for now. 
 * The detected text is shown in the textarea below.
