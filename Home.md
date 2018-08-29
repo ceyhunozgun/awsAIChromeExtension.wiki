@@ -47,7 +47,7 @@ Go to a page and try the extension.
 * The detected text is shown in the text area below.
 
 You can view a demo video [here](https://youtu.be/xFIGO1W0DLI)
-[![Video](https://www.youtube.com/upload_thumbnail?v=xFIGO1W0DLI&amp;t=hqdefault)](https://youtu.be/xFIGO1W0DLI)
+[![Video](https://i.ytimg.com/vi/xFIGO1W0DLI/hqdefault.jpg)](https://youtu.be/xFIGO1W0DLI)
 
 
 
