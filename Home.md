@@ -46,8 +46,7 @@ Go to a page and try the extension.
 * The image is shown in the dialog and sent to Rekognition for detecting text. Please note that Amazon Rekognition can detect up to 50 words for now. 
 * The detected text is shown in the text area below.
 
-
- 
+You can view a demo video [here](https://youtu.be/xFIGO1W0DLI)
 
 
 
